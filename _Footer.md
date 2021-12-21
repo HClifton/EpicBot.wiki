@@ -1,0 +1,1 @@
+# Be sure to check out the main thread on this repo to view a folder of all the bot commands and there source code as well as the bots source code!
